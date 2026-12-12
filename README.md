@@ -2,8 +2,6 @@ Hi! I'm studying mechatronics engineering at the [University of Waterloo](https:
 
 Currently I'm at [Toyota](https://www.toyota.com/), and I was previously at [Adcero](https://www.adcero.io/).
 
-I'm interested in distributed systems, infrastructure engineering, and machine learning.
-
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
